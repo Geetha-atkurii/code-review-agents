@@ -1,0 +1,11 @@
+diff --git a/src/app.py b/src/app.py
+--- a/src/app.py
++++ b/src/app.py
+@@ -1,6 +1,8 @@
+ import os
+ import unused_module
+ API_KEY = "sk-live-1234567890abcdefghijkl"
+ def get_user(name):
+-    query = "SELECT * FROM users WHERE name = '" + name + "'"
++    query = "SELECT * FROM users WHERE name = '" + name + "'"
+     return db.execute(query)

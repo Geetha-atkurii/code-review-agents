@@ -1,0 +1,6 @@
+[
+  {"file":"src/app.py","line":3,"severity":"critical","category":"security","message":"Hardcoded API key","confidence":1.0},
+  {"file":"src/app.py","line":6,"severity":"high","category":"security","message":"SQL string concatenation","confidence":1.0},
+  {"file":"src/app.py","line":2,"severity":"low","category":"quality","message":"Unused import","confidence":1.0},
+  {"file":"src/app.py","line":4,"severity":"medium","category":"tests","message":"Changed logic without corresponding test","confidence":1.0}
+]
